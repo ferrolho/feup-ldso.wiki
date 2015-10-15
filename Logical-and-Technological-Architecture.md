@@ -1,3 +1,3 @@
 asdasd
 
-![asdasd](docs/2015-10-15/logical-architecture.jpg)
+![asdasd](https://raw.githubusercontent.com/ferrolho/feup-ldso/master/docs/2015-10-15/technological-architecture.jpg)
