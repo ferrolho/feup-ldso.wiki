@@ -1,6 +1,6 @@
 # The problem
 
-In our days food waste is a huge problem. There are thousands and thousands of tons of food thrown away because the expired date is close and the retailers, restaurants and others food entities have to get rid of it just because the law doesn’t allow, although the food is still edible.
+These days food waste is a huge problem. There are thousands and thousands of tons of food thrown away because the expiration date is near, and the retailers, restaurants, and others food entities have to get rid of it just because the law does not allow them to be consumed/sold, although the food is still edible.
 
 
 # The solution
