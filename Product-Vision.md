@@ -18,7 +18,7 @@ The resources flow can be described with six stages:
 
 3. A **Transporter (T)** is then allocated to ensure the transportation of these resources from the **Supplier** to the **SC**.
 
-4. When the resources arrive at the **SC**, the user in charge of that SC validates the transportation (i.e. what he/she ordered was in fact what the **Transporter** delivered), checks the resources expiration dates, sorts them accordingly, and finally stores them.
+4. When the resources arrive at the **SC**, the user in charge of that **SC** validates the transportation (i.e. what he/she ordered was in fact what the **Transporter** delivered), checks the resources expiration dates, sorts them accordingly, and finally stores them.
 
 5. After step 4, the resources become available to be delivered to the final user: the **Consumer**. The **Consumer** can browse through the stock of the many **SCs** and make a request of a certain resource.
 
