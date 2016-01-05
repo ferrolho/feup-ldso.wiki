@@ -1,6 +1,6 @@
 ### Customer Review
 
-For the first iteration the team planned to prepare to setup the environment, such as setuping the continuous integration software(Travis); prepareing a hosting server to place our on-going aplication so that our Product Owner could see our progress; creating unit tests and acceptance tests; and, if possible start one or two User Stories.
+For the first iteration the team planned to prepare to setup the environment, such as setuping the continuous integration software (Travis); prepareing a hosting server to place our on-going aplication so that our Product Owner could see our progress; creating unit tests and acceptance tests; and, if possible start one or two User Stories.
 
 So, in the end of this sprint, we could accomplish our main goals: setuping, at its fullest, the environment (both continuous integration and hosting server). After everything was ready, the team focused on thinking about what User Stories should be done first so that we could achieve a minimum product viable, even after meeting with our Product Owner and pointing the priority of them.
 
