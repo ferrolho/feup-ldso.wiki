@@ -1,4 +1,4 @@
-### Customer Review (or Demo)
+### Customer Review
 
 -The work the team committed to delivering
 
