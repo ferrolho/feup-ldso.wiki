@@ -1,4 +1,4 @@
-Customer Review (or Demo)
+### Customer Review
 
 -The work the team committed to delivering
 
@@ -12,7 +12,7 @@ Customer Review (or Demo)
 
 -Priority review (for the next iteration/sprint)
 
-Team Retrospective
+### Team Retrospective
 
 -Things that the team is doing well that they should keep doing
 
