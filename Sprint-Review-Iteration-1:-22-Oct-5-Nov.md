@@ -1,4 +1,4 @@
-## Customer Review (or Demo)
+### Customer Review (or Demo)
 
 For the first iteration the team planned to prepare to setup the environment, such as setuping the continuous integrations software(Travis); prepareing a hosting server to place our on-going aplication so that our Product Owner could see our progress; creating unit tests and acceptance tests; and, if possible start one or two User Stories.
 
