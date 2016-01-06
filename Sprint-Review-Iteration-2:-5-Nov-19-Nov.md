@@ -10,6 +10,6 @@ For the next sprint, we will focus our effort to increase our velocity, so that,
 
 ### Team Retrospective
 
-As in the previous sprint, the team is keeping everything organized, each member knows what to do and keeps its part well commented. This way we can understand quickly what everyone has been doing doing.
+As in the previous sprint, the team is keeping everything organized, each member knows what to do and keeps its part well commented. This way we can understand quickly what everyone has been doing.
 
 One small concert for the low velocity in this sprint is the lack of practice with the tecnologies that we are using.
