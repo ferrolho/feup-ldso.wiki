@@ -10,4 +10,4 @@ Since the next sprint is the last one, our Product Owner proposed what should be
 
 ### Team Retrospective
 
-Increasing the rythm and workflow cause of a better experience and knowledge of the tecnologies; keeping the development process organized and with in the schedule are the keys of our sucess. 
+Increasing the rythm and workflow cause of a better experience and knowledge of the tecnologies; keeping the development process organized and with in the schedule are the keys of our success. 
