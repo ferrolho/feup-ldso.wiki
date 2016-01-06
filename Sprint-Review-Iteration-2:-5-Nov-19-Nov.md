@@ -1,21 +1,15 @@
 ### Customer Review
 
--The work the team committed to delivering
+In this sprint, following the idea of the previous one, we planned to advance on the User Stories that had high priority and provides a minimum viable product. For that, each developer asigned to a User Story. Meanwhile, other elements had the objective to create a list of unit tests.
 
--The work they completed
+At the end of the sprint, not every User Story have been finished. The team accomplished the register, login and an important role in our product: Supplier (listting his/her offers) for this iteration along side with the unit tests.
 
--Key decisions that were made during the iteration/sprint (this may include technical, market-driven, requirements, etc, and can be decisions made by the team, the product owner, the customers, or anyone else)
+To create a minimum viable product, the team efforts was to create a simple flow of action in our product: list, create and accept offers to all possible roles: Supplier, Sorting Center, Requester and Transporter.
 
--Project metrics (code coverage, etc)
-
--Demo of the work itself
-
--Priority review (for the next iteration/sprint)
+For the next sprint, we will focus our effort to increase our velocity, so that, we can complete more high priority User Stories to give more value to our product. 
 
 ### Team Retrospective
 
--Things that the team is doing well that they should keep doing
+As in the previous sprint, the team is keeping everything organized, each member knows what to do and keeps its part well commented. This way we can understand quickly what everyone has been doing doing.
 
--Things they should start doing in order to improve
-
--Things that are keeping them from performing at their best that they should stop doing
+One small concert for the low velocity in this sprint is the lack of practice with the tecnologies that we are using.
